@@ -6,6 +6,7 @@ Personal portfolio featuring my software engineering experience at Oracle, Java 
 
 ## Featured work
 
+- **CivicSane:** Civic issue reporting and resolution tracking built with Java 21, Spring Boot, and PostgreSQL. Includes location-based routing, deadline escalation, and oversight analytics.
 - **CollectiWise:** Agentic data-collection automation for Oracle Supply Chain Planning Cloud.
 - **Online Ticket Booking System:** Organizer, Admin, and Customer workflows built with Oracle ADF, Java, Oracle Database, and JDeveloper.
 - Additional public projects cover operating-system algorithms, finite automata, and student performance analysis.
