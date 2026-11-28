@@ -83,6 +83,8 @@ nav a:hover { color: var(--green); background: #eaf0e3; }
 .role-points strong { color: var(--ink); font-weight: 600; }
 .project-grid { display: grid; gap: 22px; }
 .case-card { border: 1px solid var(--line); border-radius: 8px; background: var(--surface); padding: 24px 20px; }
+.case-card-lead { scroll-margin-top: 92px; }
+.case-card-lead .tags { margin-bottom: 20px; }
 .case-category { color: var(--green); font: 500 11px/1.6 var(--mono); letter-spacing: .5px; margin-bottom: 12px; }
 .case-card h3 { font-size: 27px; font-weight: 600; line-height: 1.25; letter-spacing: -.6px; margin-bottom: 14px; }
 .case-intro { font-size: 16px; line-height: 1.75; color: var(--muted); margin-bottom: 16px; }
@@ -227,6 +229,9 @@ details[open]>summary .expand-mark { transform: rotate(45deg); }
   .case-card h3 { min-height: 68px; }
   .case-card>.case-intro { min-height: 84px; }
   .case-card>.tags { min-height: 38px; align-content: flex-start; }
+  .case-card-lead { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 32px; padding: 28px 30px; }
+  .case-card-lead h3 { min-height: 0; }
+  .case-card-lead .tags, .case-card-lead .case-points { margin-bottom: 0; padding-bottom: 0; }
   .case-points { padding-bottom: 24px; }
   .case-result { margin-top: auto; }
   .skills-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
